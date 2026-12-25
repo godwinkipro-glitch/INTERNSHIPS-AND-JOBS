@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1f3a">
+  <title>SmartJobs KE | Verified Job Alerts</title>
+  <meta name="description" content="Get verified job adverts, attachments and internship opportunities delivered to your WhatsApp with SmartJobs KE.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b1f3a;--blue:#1769e0;--sky:#eaf2ff;--ink:#17243a;--muted:#62718a;--line:#e2e9f3;--gold:#ffc857}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#f7f9fc}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{background:var(--navy);color:white}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font:800 21px Manrope,sans-serif;letter-spacing:-.7px}.brand span{color:var(--gold)}
+    .navlinks{display:flex;align-items:center;gap:25px;color:#dce7f7;font-size:14px}.navlinks a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:11px;padding:14px 20px;font:700 14px "DM Sans";cursor:pointer;transition:.2s}
+    .btn-primary{background:var(--blue);color:white;box-shadow:0 8px 22px #1769e033}.btn-primary:hover{background:#0957c8;transform:translateY(-1px)}
+    .btn-light{background:white;color:var(--navy)}.btn-outline{border:1px solid #b9c9df;color:white;background:transparent}
+    .hero{background:linear-gradient(120deg,#0b1f3a 0%,#123b70 100%);color:white;padding:76px 0 88px;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff18;border-radius:50%;right:-100px;top:-170px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;background:#ffffff14;border:1px solid #ffffff26;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:700;color:#dceaff}
+    h1{font:800 clamp(36px,5vw,58px)/1.08 Manrope,sans-serif;letter-spacing:-2px;margin:22px 0 18px;max-width:680px}
+    .hero p{color:#d5e2f5;font-size:17px;line-height:1.7;max-width:570px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:#c7d7ed;font-size:12px}.trust span:before{content:"✓";color:var(--gold);font-weight:800;margin-right:7px}
+    .price-card{background:white;color:var(--ink);border-radius:20px;padding:28px;box-shadow:0 25px 65px #0003;max-width:360px;margin-left:auto}
+    .price-card small{color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px}.price{font:800 45px Manrope;color:var(--navy);margin:8px 0 2px}.price span{font:600 14px "DM Sans";color:var(--muted)}
+    .price-card p{color:var(--muted);font-size:13px;margin:12px 0 18px}.price-card .btn{width:100%}.secure{font-size:11px;color:#7b8799;text-align:center;margin-top:12px}
+    section{padding:68px 0}.section-head{text-align:center;max-width:620px;margin:0 auto 34px}.section-head h2{font:800 30px Manrope;color:var(--navy);margin:0 0 10px;letter-spacing:-.8px}.section-head p{color:var(--muted);line-height:1.6;margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px}.ico{width:44px;height:44px;border-radius:13px;background:var(--sky);display:grid;place-items:center;font-size:21px;margin-bottom:17px}.card h3{margin:0 0 8px;color:var(--navy);font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+    .how{background:white}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border:1px solid var(--line);border-radius:15px}.num{font:800 13px Manrope;color:var(--blue);background:var(--sky);border-radius:9px;padding:8px 10px;display:inline-block;margin-bottom:14px}.step h3{margin:0 0 7px;color:var(--navy);font-size:16px}.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+    .subscribe{background:var(--sky)}.paybox{max-width:690px;margin:auto;background:white;border:1px solid #d9e6fb;border-radius:20px;padding:30px;text-align:center}.paybox .till{font:800 36px Manrope;color:var(--blue);letter-spacing:1px;margin:8px 0}.paybox p{color:var(--muted);line-height:1.6}.paybox ol{text-align:left;max-width:390px;margin:20px auto;color:var(--ink);line-height:2;font-size:14px}
+    .register{background:white}.form{max-width:650px;margin:auto;background:#f8faff;border:1px solid var(--line);padding:26px;border-radius:18px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;font-weight:700;margin-bottom:7px;color:#34435a}input,select{width:100%;padding:13px 14px;border:1px solid #cfdaea;border-radius:10px;font:14px "DM Sans";background:white;color:var(--ink)}input:focus,select:focus{outline:2px solid #b7d2ff;border-color:var(--blue)}.form button{width:100%;margin-top:18px}.note{text-align:center;font-size:12px;color:var(--muted);margin:12px 0 0}
+    footer{background:var(--navy);color:#d5e2f5;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.foot small{color:#aabbd3}
+    .toast{display:none;margin-top:12px;padding:12px;background:#e8f5ed;color:#17633a;border-radius:9px;font-size:13px}
+    @media(max-width:760px){.nav{height:66px}.navlinks{display:none}.hero{padding:55px 0 60px}.hero-grid{grid-template-columns:1fr;gap:32px}.price-card{margin:0;max-width:none}.cards,.steps{grid-template-columns:1fr}.section-head h2{font-size:26px}section{padding:52px 0}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.wrap{width:min(100% - 32px,1120px)}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">SmartJobs<span> KE</span></a>
+    <nav class="navlinks"><a href="#opportunities">Opportunities</a><a href="#how">How it works</a><a href="#subscribe">Subscribe</a><a href="#register">Register</a></nav>
+    <a class="btn btn-outline" href="#register">Get started</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">✦ YOUR NEXT OPPORTUNITY STARTS HERE</div>
+        <h1>Find opportunities. Move your career forward.</h1>
+        <p>Get job alerts, attachments and internship opportunities shared directly with you on WhatsApp. Spend less time searching and more time applying.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#subscribe">Subscribe for KSh 50</a><a class="btn btn-light" href="#opportunities">Explore opportunities</a></div>
+        <div class="trust"><span>Kenya-focused alerts</span><span>Convenient WhatsApp updates</span><span>Simple weekly plan</span></div>
+      </div>
+      <div class="price-card">
+        <small>Simple weekly subscription</small>
+        <div class="price">KSh 50 <span>/ week</span></div>
+        <p>Get access to our shared opportunity alerts for the week.</p>
+        <a class="btn btn-primary" href="#subscribe">View payment details</a>
+        <div class="secure">M-Pesa Buy Goods payment</div>
+      </div>
+    </div>
+  </section>
+  <section id="opportunities">
+    <div class="wrap">
+      <div class="section-head"><h2>Opportunities worth knowing about</h2><p>Explore the categories of opportunities featured on SmartJobs KE.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">🎓</div><h3>Attachments</h3><p>Find industrial attachments and practical learning opportunities to build experience.</p></article>
+        <article class="card"><div class="ico">🚀</div><h3>Internships</h3><p>Discover internship opportunities that can help you take the next step in your career.</p></article>
+        <article class="card"><div class="ico">💼</div><h3>Verified job adverts</h3><p>Receive job adverts shared for your review, with application details where available.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="section-head"><h2>Get started in three steps</h2><p>A straightforward process to join the SmartJobs KE alert service.</p></div>
+      <div class="steps">
+        <article class="step"><span class="num">01</span><h3>Register your details</h3><p>Tell us your name, WhatsApp number and area of specialization.</p></article>
+        <article class="step"><span class="num">02</span><h3>Pay the weekly fee</h3><p>Pay KSh 50 using the M-Pesa Buy Goods Till number shown below.</p></article>
+        <article class="step"><span class="num">03</span><h3>Receive job alerts</h3><p>After your registration and payment are confirmed, receive relevant alerts on WhatsApp.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="subscribe" id="subscribe">
+    <div class="wrap">
+      <div class="section-head"><h2>Subscribe to SmartJobs KE</h2><p>Weekly access to job and career opportunity alerts for KSh 50.</p></div>
+      <div class="paybox">
+        <div class="eyebrow" style="background:#eaf2ff;color:#1769e0;border:0">M-PESA BUY GOODS</div>
+        <div class="till">3524883</div>
+        <strong>Weekly subscription: KSh 50</strong>
+        <p>Use the Till number below to make your payment. Keep your M-Pesa confirmation message for reference.</p>
+        <ol><li>Open M-Pesa on your phone.</li><li>Select <strong>Lipa na M-Pesa</strong>, then <strong>Buy Goods and Services</strong>.</li><li>Enter Till number <strong>3524883</strong>.</li><li>Enter <strong>KSh 50</strong> and complete the payment.</li></ol>
+        <a class="btn btn-primary" href="#register">Continue to registration</a>
+        <p class="note">Please confirm the business name displayed by M-Pesa before completing payment.</p>
+      </div>
+    </div>
+  </section>
+  <section class="register" id="register">
+    <div class="wrap">
+      <div class="section-head"><h2>Register your interest</h2><p>Share your details and the type of opportunities you are looking for.</p></div>
+      <form class="form" id="joinForm">
+        <div class="fields">
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" placeholder="Your full name" required></div>
+          <div class="field"><label for="phone">WhatsApp number</label><input id="phone" name="phone" type="tel" placeholder="e.g. 07XXXXXXXX" required></div>
+          <div class="field full"><label for="area">Field / area of specialization</label><input id="area" name="area" placeholder="e.g. Plumber, electrician, accounting, IT" required></div>
+          <div class="field full"><label for="category">Opportunity you are interested in</label><select id="category" name="category" required><option value="">Select a category</option><option>Attachments</option><option>Internships</option><option>Verified jobs</option><option>All opportunities</option></select></div>
+        </div>
+        <button class="btn btn-primary" type="submit">Prepare registration message</button>
+        <div class="toast" id="toast">Your message is ready. If WhatsApp does not open, copy your details and contact SmartJobs KE directly.</div>
+        <p class="note">Submitting opens WhatsApp with your details for you to send. Your registration is not complete until you send the message.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#">SmartJobs<span> KE</span></a><small>© <span id="year"></span> SmartJobs KE. Opportunity starts with information.</small></div></footer>
+<script>
+  // Update this WhatsApp number if your official SmartJobs KE contact changes.
+  const SMARTJOBS_WHATSAPP = "254796501646";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("joinForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const message = `Hello SmartJobs KE, I would like to register for job alerts.%0AName: ${encodeURIComponent(data.get("name"))}%0AWhatsApp: ${encodeURIComponent(data.get("phone"))}%0AArea of specialization: ${encodeURIComponent(data.get("area"))}%0AInterested in: ${encodeURIComponent(data.get("category"))}%0ASubscription: KSh 50 per week%0AM-Pesa Till: 3524883`;
+    document.getElementById("toast").style.display = "block";
+    window.open(`https://wa.me/${SMARTJOBS_WHATSAPP}?text=${message}`, "_blank", "noopener");
+  });
+</script>
+</body>
+</html>
